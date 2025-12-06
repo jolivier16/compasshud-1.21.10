@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "compasshud",
+	"version": "${version}",
+	"name": "compasshud",
+	"description": "This is a lightweight compass and location HUD",
+	"authors": [
+		"twodandy"
+	],
+	"contact": {
+		"homepage": "https://devjam.es",
+		"sources": "https://github.com/jolivier16/"
+	},
+	"license": "MIT",
+	"icon": "assets/compasshud/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"not.twodandy.compasshud.Compasshud"
+		],
+		"fabric-datagen": [
+			"not.twodandy.compasshud.CompasshudDataGenerator"
+		],
+        "client": [
+          "not.twodandy.compasshud.compassHudClient"
+        ]
+	},
+	"mixins": [
+		"compasshud.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.1",
+		"minecraft": "~1.21.10",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
